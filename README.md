@@ -1,8 +1,8 @@
 # dog-yelp-oneline-20261211
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-111827)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
-[![Python 3](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![MIT License](https://img.shields.io/github/license/katsumitasachiko-afk/dog-yelp-oneline-20261211)](LICENSE)
+[![make.fun · u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/katsumitasachiko-afk/dog-yelp-oneline-20261211/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/katsumitasachiko-afk/dog-yelp-oneline-20261211/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
 A dog's one-line review of living with its person, written for [Your Dog's One-Line Yelp Review of Living With You](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde). A ball under the fridge turns a complaint about the layout into a reason to stay.
 
